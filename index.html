@@ -1,0 +1,115 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2022 山中靜靜 · 深山裡的耶誕假期</title><style>body{margin:0;font-family:"Noto Serif TC",serif;background:#f7f3ec;color:#26303a}header{height:84vh;background:url(images/sjj-033.jpg) center 38%/cover;display:flex;align-items:flex-end;color:#fff}header div{padding:40px;background:linear-gradient(transparent,rgba(15,35,55,.8));width:100%}h1{font-size:clamp(34px,7vw,64px);margin:0}header p{font-size:18px}nav{position:sticky;top:0;background:#14506bee;padding:10px;text-align:center;z-index:5}nav a{color:#e8f2f8;margin:0 8px;text-decoration:none;font-size:14px}section{max-width:1180px;margin:0 auto;padding:44px 20px}section>p{line-height:1.9;font-size:17px}.date{color:#c05a2e;letter-spacing:2px;font-size:14px}h2{font-size:32px;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}figure{margin:0;background:#fff;padding:8px;box-shadow:0 2px 10px rgba(39,65,86,.12)}figure img{width:100%;height:300px;object-fit:cover;cursor:pointer;display:block}figcaption{padding:10px 4px 4px;font-size:15px;line-height:1.6}figcaption span{display:block;color:#999;font-size:12px}.mood{background:#e9e2d2}.mood p{font-size:18px;line-height:2}#lb{display:none;position:fixed;inset:0;background:rgba(10,18,28,.95);z-index:50;text-align:center}#lb img{max-width:92vw;max-height:82vh;margin-top:4vh}#lb button{position:absolute;background:none;border:none;color:#fff;font-size:42px;cursor:pointer}#close{top:10px;right:22px}#prev{left:16px;top:45%}#next{right:16px;top:45%}#cap{color:#eee;padding:12px;font-size:16px}
+/* Motion effects v3 (no snow) */
+html{scroll-behavior:smooth}
+header,.hero{position:relative;overflow:hidden}
+header::before{content:"";position:absolute;inset:-6%;background-image:var(--hero,none);background-position:center 30%;background-size:cover;animation:kb 18s ease-in-out infinite alternate;z-index:0}
+header>*{position:relative;z-index:1}
+.hero>img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1) translateY(0)}to{transform:scale(1.12) translateY(-2%)}}
+h1{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+#progress{position:fixed;top:0;left:0;height:3px;background:#e08a4c;width:0;z-index:99}
+html.motion figure,html.motion .card{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease;transform-style:preserve-3d;will-change:transform}
+html.motion figure.in,html.motion .card.in{opacity:1;transform:none}
+figure:hover,.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(0,0,0,.28)}
+figure img,.card img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+figure:hover img,.card:hover img{transform:scale(1.045)}
+.grid,.cards{perspective:900px}
+html.motion section h2,html.motion .ch h2{position:relative;display:inline-block}
+html.motion section h2::after,html.motion .ch h2::after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:0;background:linear-gradient(90deg,#e08a4c,#f0c040);transition:width 1s cubic-bezier(.2,.7,.2,1) .2s}
+html.motion section h2.in::after,html.motion .ch h2.in::after{width:100%}
+nav a{transition:color .25s}
+nav a.active{color:#ffd9ae;font-weight:700}
+#topBtn{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:#274156;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(14px);transition:all .4s ease;z-index:60;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+#topBtn.show{opacity:1;pointer-events:auto;transform:none}
+#topBtn:hover{background:#e08a4c;transform:translateY(-3px)}
+#lb img{animation:zoomin .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes zoomin{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.motion figure,html.motion .card{opacity:1;transform:none}}
+header::before{background-position:center 55%}</style><script>document.documentElement.classList.add('motion')</script></head><body>
+<header><div><h1>2022 山中靜靜</h1><p>2022 年 12 月 24 日 – 12 月 25 日 · 蟬說：山中靜靜 · 深山裡的耶誕假期</p></div></header>
+<nav><a href="#ch1">12月24日</a><a href="#ch2">12月25日清晨</a><a href="#ch3">山下走走</a><a href="#mood">心情寫照</a></nav>
+<section id="ch1"><div class="date">2022 年 12 月 24 日</div><h2>12月24日 · 平安夜，進山</h2><p>午後抵達台中太平酒桶山的「蟬說：山中靜靜」，白色拱形帳篷沿著草坪排開，山巒就在眼前。趁天光還在，沿著菜園與樹林走了一圈，看紅葉、看竹林、看山影一層層沉下去。傍晚串燈亮起，帳篷透出暖光；平安夜的晚餐在長桌前熱熱鬧鬧，夜裡再擠進帳篷裡聊天，山裡的夜，安靜得只剩下笑聲。</p><div class="grid">
+<figure><img src="images/sjj-001.jpg" alt="抵達營地，車停在山腳下，抬頭就是層層山巒" loading="lazy"><figcaption>抵達營地，車停在山腳下，抬頭就是層層山巒<span>2022-12-24 15:15 · IMG_8575</span></figcaption></figure>
+<figure><img src="images/sjj-002.jpg" alt="營地的主建築，木造陽台望向山谷" loading="lazy"><figcaption>營地的主建築，木造陽台望向山谷<span>2022-12-24 15:16 · IMG_8576</span></figcaption></figure>
+<figure><img src="images/sjj-003.jpg" alt="白色拱形帳篷一字排開，木棧道前擺著樹樁座椅" loading="lazy"><figcaption>白色拱形帳篷一字排開，木棧道前擺著樹樁座椅<span>2022-12-24 16:15 · IMG_8577</span></figcaption></figure>
+<figure><img src="images/sjj-004.jpg" alt="傍晚前的帳篷草坪，山影慢慢沉下來" loading="lazy"><figcaption>傍晚前的帳篷草坪，山影慢慢沉下來<span>2022-12-24 16:15 · IMG_8578</span></figcaption></figure>
+<figure><img src="images/sjj-005.jpg" alt="營地大草坪與樹林，主建築在後方" loading="lazy"><figcaption>營地大草坪與樹林，主建築在後方<span>2022-12-24 16:17 · IMG_8580</span></figcaption></figure>
+<figure><img src="images/sjj-006.jpg" alt="直幅望向遠山，冬日陽光落在山脊上" loading="lazy"><figcaption>直幅望向遠山，冬日陽光落在山脊上<span>2022-12-24 16:18 · IMG_8583</span></figcaption></figure>
+<figure><img src="images/sjj-007.jpg" alt="菜園沿著山坡展開，採收的籃子放在田邊" loading="lazy"><figcaption>菜園沿著山坡展開，採收的籃子放在田邊<span>2022-12-24 16:19 · IMG_8586</span></figcaption></figure>
+<figure><img src="images/sjj-008.jpg" alt="高大的樹林之間，白帳篷若隱若現" loading="lazy"><figcaption>高大的樹林之間，白帳篷若隱若現<span>2022-12-24 16:21 · IMG_8589</span></figcaption></figure>
+<figure><img src="images/sjj-009.jpg" alt="轉紅的樹葉在冬日裡格外醒目" loading="lazy"><figcaption>轉紅的樹葉在冬日裡格外醒目<span>2022-12-24 16:21 · IMG_8591</span></figcaption></figure>
+<figure><img src="images/sjj-010.jpg" alt="竹林剪影後，山巒一層比一層淡" loading="lazy"><figcaption>竹林剪影後，山巒一層比一層淡<span>2022-12-24 16:21 · IMG_8593</span></figcaption></figure>
+<figure><img src="images/sjj-011.jpg" alt="垂吊的紅色小花，像山裡掛著的小燈籠" loading="lazy"><figcaption>垂吊的紅色小花，像山裡掛著的小燈籠<span>2022-12-24 16:22 · IMG_8596</span></figcaption></figure>
+<figure><img src="images/sjj-012.jpg" alt="木欄杆旁的小徑，串燈已經亮起" loading="lazy"><figcaption>木欄杆旁的小徑，串燈已經亮起<span>2022-12-24 16:22 · IMG_8597</span></figcaption></figure>
+<figure><img src="images/sjj-013.jpg" alt="木棧平台上的涼亭，傍晚燈光溫暖" loading="lazy"><figcaption>木棧平台上的涼亭，傍晚燈光溫暖<span>2022-12-24 16:23 · IMG_8599</span></figcaption></figure>
+<figure><img src="images/sjj-014.jpg" alt="天色將暗，山谷的輪廓還留著最後一點光" loading="lazy"><figcaption>天色將暗，山谷的輪廓還留著最後一點光<span>2022-12-24 16:51 · IMG_8601</span></figcaption></figure>
+<figure><img src="images/sjj-015.jpg" alt="串燈亮起，帳篷在暮色裡透出暖光" loading="lazy"><figcaption>串燈亮起，帳篷在暮色裡透出暖光<span>2022-12-24 17:35 · IMG_8603</span></figcaption></figure>
+<figure><img src="images/sjj-016.jpg" alt="夜幕低垂，整排帳篷與串燈映在草坪上" loading="lazy"><figcaption>夜幕低垂，整排帳篷與串燈映在草坪上<span>2022-12-24 17:35 · IMG_8606</span></figcaption></figure>
+<figure><img src="images/sjj-017.jpg" alt="平安夜晚餐，大家擠在長桌前比讚合照" loading="lazy"><figcaption>平安夜晚餐，大家擠在長桌前比讚合照<span>2022-12-24 17:44 · IMG_8608</span></figcaption></figure>
+<figure><img src="images/sjj-018.jpg" alt="餐廳天花板上，藤編燈一盞盞亮著" loading="lazy"><figcaption>餐廳天花板上，藤編燈一盞盞亮著<span>2022-12-24 17:44 · IMG_8610</span></figcaption></figure>
+<figure><img src="images/sjj-019.jpg" alt="夜裡的營地，串燈在草坪上空織成一片光" loading="lazy"><figcaption>夜裡的營地，串燈在草坪上空織成一片光<span>2022-12-24 19:09 · IMG_8611</span></figcaption></figure>
+<figure><img src="images/sjj-020.jpg" alt="帳篷裡圍坐小桌，朋友們比著勝利手勢" loading="lazy"><figcaption>帳篷裡圍坐小桌，朋友們比著勝利手勢<span>2022-12-24 19:44 · IMG_8613</span></figcaption></figure>
+<figure><img src="images/sjj-021.jpg" alt="帳篷一角，朋友們對著鏡頭豎起拇指" loading="lazy"><figcaption>帳篷一角，朋友們對著鏡頭豎起拇指<span>2022-12-24 19:45 · IMG_8614</span></figcaption></figure>
+<figure><img src="images/sjj-022.jpg" alt="夜深了，大家擠在帳篷裡留下大合照" loading="lazy"><figcaption>夜深了，大家擠在帳篷裡留下大合照<span>2022-12-24 20:58 · IMG_8618</span></figcaption></figure>
+</div></section>
+<section id="ch2"><div class="date">2022 年 12 月 25 日</div><h2>12月25日 · 清晨，山裡醒來</h2><p>耶誕清晨在山裡醒來，窗邊掛著節日旗幟，花圈寫著 Merry Christmas。早餐檯熱氣騰騰，吃飽了到草坪上打羽球、坐在帳篷前曬太陽，最後全體朋友在白帳篷前站成一排，藍天與山巒作背景，留下這趟最整齊的一張大合照。</p><div class="grid">
+<figure><img src="images/sjj-023.jpg" alt="編織掛飾垂在木樑下，手工的溫度" loading="lazy"><figcaption>編織掛飾垂在木樑下，手工的溫度<span>2022-12-25 07:43 · IMG_8621</span></figcaption></figure>
+<figure><img src="images/sjj-024.jpg" alt="窗邊掛著 Happy Holidays 旗幟，陽光灑進來" loading="lazy"><figcaption>窗邊掛著 Happy Holidays 旗幟，陽光灑進來<span>2022-12-25 07:43 · IMG_8622</span></figcaption></figure>
+<figure><img src="images/sjj-025.jpg" alt="早餐檯上一字排開的熱菜，山裡的清晨開動" loading="lazy"><figcaption>早餐檯上一字排開的熱菜，山裡的清晨開動<span>2022-12-25 07:43 · IMG_8623</span></figcaption></figure>
+<figure><img src="images/sjj-026.jpg" alt="木造櫃檯掛著耶誕裝飾，節日的氣氛還在" loading="lazy"><figcaption>木造櫃檯掛著耶誕裝飾，節日的氣氛還在<span>2022-12-25 07:44 · IMG_8624</span></figcaption></figure>
+<figure><img src="images/sjj-027.jpg" alt="Merry Christmas 花圈，紅蝴蝶結與聖誕紅" loading="lazy"><figcaption>Merry Christmas 花圈，紅蝴蝶結與聖誕紅<span>2022-12-25 07:44 · IMG_8625</span></figcaption></figure>
+<figure><img src="images/sjj-028.jpg" alt="耶誕早晨，三個人在窗邊餐桌前合照" loading="lazy"><figcaption>耶誕早晨，三個人在窗邊餐桌前合照<span>2022-12-25 07:52 · IMG_8628</span></figcaption></figure>
+<figure><img src="images/sjj-029.jpg" alt="清晨的營地草坪，帳篷還帶著夜裡的安靜" loading="lazy"><figcaption>清晨的營地草坪，帳篷還帶著夜裡的安靜<span>2022-12-25 09:05 · IMG_8629</span></figcaption></figure>
+<figure><img src="images/sjj-030.jpg" alt="草坪上打起羽球，帳篷在後方排開" loading="lazy"><figcaption>草坪上打起羽球，帳篷在後方排開<span>2022-12-25 09:12 · IMG_8630</span></figcaption></figure>
+<figure><img src="images/sjj-031.jpg" alt="背對鏡頭揮拍，影子拉得長長的" loading="lazy"><figcaption>背對鏡頭揮拍，影子拉得長長的<span>2022-12-25 09:12 · IMG_8631</span></figcaption></figure>
+<figure><img src="images/sjj-032.jpg" alt="三個人坐在帳篷前的木平台上曬太陽" loading="lazy"><figcaption>三個人坐在帳篷前的木平台上曬太陽<span>2022-12-25 10:10 · IMG_8634</span></figcaption></figure>
+<figure><img src="images/sjj-033.jpg" alt="全體朋友在白帳篷前大合照，有人高高舉起手" loading="lazy"><figcaption>全體朋友在白帳篷前大合照，有人高高舉起手<span>2022-12-25 白天 · IMG_8665</span></figcaption></figure>
+<figure><img src="images/sjj-034.jpg" alt="陽光穿過黃綠色的枝葉，近看像羽毛" loading="lazy"><figcaption>陽光穿過黃綠色的枝葉，近看像羽毛<span>2022-12-25 10:21 · IMG_8640</span></figcaption></figure>
+<figure><img src="images/sjj-035.jpg" alt="高大的樹木轉成金黃，藍天下格外明亮" loading="lazy"><figcaption>高大的樹木轉成金黃，藍天下格外明亮<span>2022-12-25 10:43 · IMG_8644</span></figcaption></figure>
+</div></section>
+<section id="ch3"><div class="date">2022 年 12 月 25 日</div><h2>12月25日 · 山下走走</h2><p>離開營地前到山下走走：走過吊橋、看溪谷與小瀑布，在涼亭下泡腳，讓山泉的熱氣慢慢升起。木造的張學良故居、石牆上的書法、牆上的畫，一路走走停停，為這趟深山耶誕收尾。</p><div class="grid">
+<figure><img src="images/sjj-036.jpg" alt="走上吊橋，山谷在腳下展開" loading="lazy"><figcaption>走上吊橋，山谷在腳下展開<span>2022-12-25 10:43 · IMG_8646</span></figcaption></figure>
+<figure><img src="images/sjj-037.jpg" alt="溪谷與山坡上的建築，吊橋橫跨遠方" loading="lazy"><figcaption>溪谷與山坡上的建築，吊橋橫跨遠方<span>2022-12-25 10:45 · IMG_8649</span></figcaption></figure>
+<figure><img src="images/sjj-038.jpg" alt="石雕兩人合力搗臼，訴說山村的生活" loading="lazy"><figcaption>石雕兩人合力搗臼，訴說山村的生活<span>2022-12-25 10:46 · IMG_8651</span></figcaption></figure>
+<figure><img src="images/sjj-039.jpg" alt="橋下溪水沖出小瀑布，石頭被水洗得發亮" loading="lazy"><figcaption>橋下溪水沖出小瀑布，石頭被水洗得發亮<span>2022-12-25 10:49 · IMG_8652</span></figcaption></figure>
+<figure><img src="images/sjj-040.jpg" alt="涼亭下大家泡著腳，熱氣慢慢升起" loading="lazy"><figcaption>涼亭下大家泡著腳，熱氣慢慢升起<span>2022-12-25 10:54 · IMG_8654</span></figcaption></figure>
+<figure><img src="images/sjj-041.jpg" alt="石砌水道延伸進涼亭，山泉緩緩流過" loading="lazy"><figcaption>石砌水道延伸進涼亭，山泉緩緩流過<span>2022-12-25 10:54 · IMG_8655</span></figcaption></figure>
+<figure><img src="images/sjj-042.jpg" alt="石牆上的書法碑刻，字跡蒼勁" loading="lazy"><figcaption>石牆上的書法碑刻，字跡蒼勁<span>2022-12-25 10:55 · IMG_8656</span></figcaption></figure>
+<figure><img src="images/sjj-043.jpg" alt="木造的張學良故居，門口掛著匾額" loading="lazy"><figcaption>木造的張學良故居，門口掛著匾額<span>2022-12-25 10:58 · IMG_8657</span></figcaption></figure>
+<figure><img src="images/sjj-044.jpg" alt="兩位年輕人在吊橋上合照，一人揮手" loading="lazy"><figcaption>兩位年輕人在吊橋上合照，一人揮手<span>2022-12-25 11:14 · IMG_8659</span></figcaption></figure>
+<figure><img src="images/sjj-045.jpg" alt="畫中女子穿著彩色傳統服飾，側臉沉靜" loading="lazy"><figcaption>畫中女子穿著彩色傳統服飾，側臉沉靜<span>2022-12-25 11:25 · IMG_8661</span></figcaption></figure>
+<figure><img src="images/sjj-046.jpg" alt="畫中長者臉上有紋面，笑容慈祥" loading="lazy"><figcaption>畫中長者臉上有紋面，笑容慈祥<span>2022-12-25 11:25 · IMG_8662</span></figcaption></figure>
+</div></section>
+<section class="mood" id="mood"><h2>心情寫照〈靜靜的山，靜靜的耶誕〉</h2>
+<p>有些耶誕節是在城市的燈火裡過的，這一年的耶誕，是在山裡。平安夜午後進山，白色帳篷沿著草坪排開，山巒一層一層退到天邊。沒有行程要趕，沒有訊息要回，朋友們把時間放得很慢：看菜園、看紅葉、看天色從藍變成暮色，看串燈一盞一盞亮起來。</p>
+<p>夜裡的山特別安靜。晚餐的熱鬧退去之後，大家擠在帳篷裡聊天，帳外是深山的夜，月光落在山裡，草坪上的串燈像低低的星星。城市裡的耶誕是熱鬧的，這裡的耶誕是靜的——靜得聽得見自己的呼吸，靜得讓人想起，一年又要過去了，而身邊的人還在。</p>
+<p>清晨在山裡醒來，陽光把帳篷照得透亮。早餐、羽球、草坪上的大合照，然後慢慢下山。兩天很短，短得像一首歌；但很多年後想起這個耶誕，想起的會是那片草坪、那排白帳篷，和朋友們在山裡靜靜一起過節的樣子。山中靜靜，人也靜靜，這就是最好的假期。</p></section>
+<div id="lb"><button id="close">×</button><button id="prev">‹</button><img id="lbimg"><button id="next">›</button><div id="cap"></div></div>
+<script>var imgs=[].slice.call(document.querySelectorAll('figure img')),cur=0,lb=document.getElementById('lb');
+function show(i){cur=(i+imgs.length)%imgs.length;document.getElementById('lbimg').src=imgs[cur].src;document.getElementById('cap').textContent=imgs[cur].alt;lb.style.display='block'}
+imgs.forEach(function(im,i){im.onclick=function(){show(i)}});
+document.getElementById('close').onclick=function(){lb.style.display='none'};
+document.getElementById('prev').onclick=function(e){e.stopPropagation();show(cur-1)};
+document.getElementById('next').onclick=function(e){e.stopPropagation();show(cur+1)};
+document.addEventListener('keydown',function(e){if(lb.style.display!=='block')return;if(e.key==='Escape')lb.style.display='none';if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});</script>
+<script>
+(function(){
+var header=document.querySelector('header');
+if(header){var bg=getComputedStyle(header).backgroundImage;if(bg&&bg!=='none'){document.documentElement.style.setProperty('--hero',bg);header.style.backgroundImage='none';}}
+var bar=document.createElement('div');bar.id='progress';document.body.appendChild(bar);
+var tb=document.createElement('button');tb.id='topBtn';tb.textContent='↑';tb.title='回到頂部';tb.onclick=function(){scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(tb);
+var hd=document.querySelector('header>div,.hero .t');
+addEventListener('scroll',function(){var h=document.documentElement,y=h.scrollTop;bar.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';tb.classList.toggle('show',y>700);if(hd&&y<innerHeight)hd.style.transform='translateY('+(y*.28)+'px)';},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+document.querySelectorAll('figure,.card').forEach(function(f,i){f.style.transitionDelay=(i%4)*70+'ms';io.observe(f);});
+document.querySelectorAll('section h2,.ch h2').forEach(function(el){io.observe(el);});
+if(matchMedia('(pointer:fine)').matches){document.querySelectorAll('figure,.card').forEach(function(f){
+ f.addEventListener('pointermove',function(e){var r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.style.transform='translateY(-6px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+ f.addEventListener('pointerleave',function(){f.style.transform='';});
+});}
+var secs=[].slice.call(document.querySelectorAll('section[id]')),links=[].slice.call(document.querySelectorAll('nav a'));
+if(secs.length&&links.length){var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('active',a.hash==='#'+e.target.id);});});},{rootMargin:'-35% 0px -55% 0px'});secs.forEach(function(s){io2.observe(s);});}
+})();
+</script>
+</body></html>
